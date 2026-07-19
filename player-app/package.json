@@ -1,0 +1,7 @@
+{
+  "name": "player-app",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch server.js"
+  }
+}
